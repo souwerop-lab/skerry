@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact Skerry</title>
+<link rel="canonical" href="https://souwerop-lab.github.io/skerry/contact.html">
+<meta name="description" content="Ask about an order, a return or sizing. We answer within one working day.">
+<meta name="theme-color" content="#ffffff">
+<!--seo--><!--/seo-->
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/HankenGrotesk-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css?v=mxoyelcu">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><a class="brand" href="index.html" aria-label="Skerry, home"><svg class="brand-mark" viewBox="0 0 28 28" aria-hidden="true"><path d="M3 21c4 0 4-5 8-5s4 5 8 5 4-5 6-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M3 12c4 0 4-5 8-5s4 5 8 5 4-5 6-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" opacity=".35"/></svg><span>Skerry</span></a>
+<nav class="site-nav" id="siteNav" aria-label="Main navigation"><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="lookbook.html">Lookbook</a><a href="size-guide.html">Size guide</a><a href="about.html">About</a></nav>
+<button class="menu-btn" type="button" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav"><svg width="20" height="14" viewBox="0 0 20 14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M0 1h20M0 7h20M0 13h20"/></svg></button>
+<button class="bag-btn" type="button" id="open-bag" aria-label="Open styling bag" aria-haspopup="dialog"><svg width="22" height="24" viewBox="0 0 24 26" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M4 8h16l1 16H3L4 8zM8 8V6a4 4 0 0 1 8 0v2"/></svg><span data-cart-count>0</span></button></header>
+<main id="main">
+<div class="wrap page-top"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>Contact</span></nav><div class="page-title"><h1>Contact</h1><p class="muted">We answer within one working day, Monday to Friday.</p></div>
+<div class="contact"><form class="form" id="contactForm" novalidate><div class="field-g"><label for="cName">Name</label><input id="cName" name="name" autocomplete="name" required aria-describedby="cNameErr"><p class="field-err" id="cNameErr" role="alert"></p></div><div class="field-g"><label for="cEmail">Email</label><input id="cEmail" name="email" type="email" inputmode="email" autocomplete="email" required aria-describedby="cEmailErr"><p class="field-err" id="cEmailErr" role="alert"></p></div>
+<div class="field-g"><label for="cTopic">Topic</label><select id="cTopic" name="topic"><option>Order or delivery</option><option>Returns and exchanges</option><option>Sizing</option><option>Something else</option></select></div><div class="field-g"><label for="cMsg">Message</label><textarea id="cMsg" name="msg" rows="5" required aria-describedby="cMsgErr"></textarea><p class="field-err" id="cMsgErr" role="alert"></p></div><button class="btn" type="submit">Send message</button><p class="form-ok" id="contactOk" role="status" hidden>Thank you. This is a demo form: nothing was sent.</p></form>
+<aside class="contact-side"><h2>Studio</h2><p>Skerry, Leith, Edinburgh<br>By appointment only</p><h2>Email</h2><p><a href="mailto:hello@skerry.example">hello@skerry.example</a></p><h2>Phone</h2><p>+44 131 555 0148<br><span class="muted">Mon–Fri, 9:00–⁠17:00 GMT</span></p></aside></div></div>
+</main>
+<footer class="site-footer"><div class="foot-grid">
+<div class="foot-brand"><a class="brand" href="index.html" aria-label="Skerry, home"><svg class="brand-mark" viewBox="0 0 28 28" aria-hidden="true"><path d="M3 21c4 0 4-5 8-5s4 5 8 5 4-5 6-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M3 12c4 0 4-5 8-5s4 5 8 5 4-5 6-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" opacity=".35"/></svg><span>Skerry</span></a><p>Clothes for a wet, bright city. Knitwear and layers, made for the weather in Leith, Edinburgh.</p></div>
+<div><h2>Shop</h2><ul><li><a href="shop.html">All products</a></li><li><a href="shop.html?cat=Knitwear">Knitwear</a></li><li><a href="shop.html?cat=Jackets">Jackets</a></li><li><a href="shop.html?cat=Shoes">Shoes</a></li><li><a href="lookbook.html">Lookbook</a></li></ul></div>
+<div><h2>Help</h2><ul><li><a href="size-guide.html">Size guide</a></li><li><a href="shipping-returns.html">Shipping &amp; returns</a></li><li><a href="contact.html">Contact</a></li><li><a href="cart.html">Your bag</a></li></ul></div>
+<div><h2>Company</h2><ul><li><a href="about.html">About Skerry</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li></ul></div>
+</div><p class="foot-demo">Demo project. The company is fictional.</p></footer>
+<dialog id="bag-dialog" aria-labelledby="bag-title"><div class="bag-heading"><h2 id="bag-title">Your styling bag</h2><button id="close-bag" type="button" aria-label="Close styling bag">&times;</button></div><div id="bag-items"></div><p id="bag-total"></p><div class="bag-actions"><a class="btn btn--line" href="shop.html">Keep shopping</a><a class="btn" href="cart.html" id="bag-go">View bag</a></div></dialog>
+<div id="bag-status" role="status" aria-live="polite"></div>
+<script src="assets/js/data.js?v=mxoyelcu" defer></script>
+<script src="assets/js/site.js?v=mxoyelcu" defer></script>
+<script src="assets/js/forms.js?v=mxoyelcu" defer></script>
+</body>
+</html>

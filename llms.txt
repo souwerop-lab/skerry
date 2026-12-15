@@ -1,0 +1,32 @@
+# Skerry
+
+> Demo project: Skerry, a fictional Edinburgh clothing brand with six full looks, a shop with filters, size finder, bag and checkout flow.
+
+## About
+
+Fictional clothing brand built as a portfolio demo. Not a real business.
+
+## Services and prices
+
+- Lomond Crew: Lambswool crew-neck knit. — 148 USD
+- Harbour Jacket: Cotton-twill chore jacket. — 298 USD
+- Court Sneaker: Leather low-top sneaker. — 158 USD
+
+## Contact
+
+- Email: help@skerry.example
+
+## Pages
+
+- [Home](https://souwerop-lab.github.io/skerry/): Skerry: knitwear and layers for a wet, bright city
+- [About Skerry | Knitwear and layers from Leith](https://souwerop-lab.github.io/skerry/about.html)
+- [Your bag | Skerry](https://souwerop-lab.github.io/skerry/cart.html)
+- [Checkout | Skerry](https://souwerop-lab.github.io/skerry/checkout.html)
+- [Order confirmed | Skerry](https://souwerop-lab.github.io/skerry/confirmation.html)
+- [Contact Skerry](https://souwerop-lab.github.io/skerry/contact.html)
+- [Lookbook: six complete outfits | Skerry](https://souwerop-lab.github.io/skerry/lookbook.html)
+- [Privacy policy | Skerry](https://souwerop-lab.github.io/skerry/privacy.html)
+- [Shipping and returns | Skerry](https://souwerop-lab.github.io/skerry/shipping-returns.html)
+- [Shop: knitwear, jackets, trousers and shoes | Skerry](https://souwerop-lab.github.io/skerry/shop.html)
+- [Size guide and size finder | Skerry](https://souwerop-lab.github.io/skerry/size-guide.html)
+- [Terms of sale | Skerry](https://souwerop-lab.github.io/skerry/terms.html)
